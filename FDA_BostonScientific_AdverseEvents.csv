@@ -1,0 +1,11 @@
+date_received,event_type,company_name,brand_name,device_problem,patient_problem,report_source
+2024-01-15,Injury,Boston Scientific,WATCHMAN FLX,Failure to Deploy,Cardiac Arrhythmia,Manufacturer
+2024-01-18,Malfunction,Boston Scientific,PROMUS ELITE,Device Migration,Chest Pain,User Facility
+2024-02-02,Injury,Boston Scientific,SYNERGY XD,Material Deformation,Vessel Damage,Manufacturer
+2024-02-10,Death,Boston Scientific,EMBLEM MRI S-ICD,Battery Failure,Cardiac Arrest,Distributor
+2024-02-18,Malfunction,Boston Scientific,POLARIS,Software Issue,Therapy Delay,Manufacturer
+2024-03-05,Injury,Boston Scientific,WATCHMAN FLX,Incomplete Seal,Stroke Symptoms,User Facility
+2024-03-12,Malfunction,Boston Scientific,PROMUS ELITE,Delivery System Issue,Procedure Delay,Manufacturer
+2024-03-25,Injury,Boston Scientific,SYNERGY XD,Device Fracture,Bleeding,Manufacturer
+2024-04-08,Malfunction,Boston Scientific,EMBLEM MRI S-ICD,Sensing Failure,No Therapy Delivered,User Facility
+2024-04-21,Injury,Boston Scientific,POLARIS,Connector Issue,Pain,Distributor
